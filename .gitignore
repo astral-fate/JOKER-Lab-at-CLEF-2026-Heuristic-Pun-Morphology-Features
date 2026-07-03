@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Data & large artifacts (never commit the JOKER corpus or caches)
+data/
+outputs/
+cache/
+cache_v3/
+*.parquet
+*.npy
+*.faiss
+*.index
+
+# Trained models
+models/
+*.pkl
+*.pt
+*.bin
+
+# Submissions
+*.zip
+!**/example_*.zip           # keep any intentionally-tracked example archive
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# LaTeX build byproducts (if the paper is added here)
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz

@@ -1,0 +1,29 @@
+# Core scientific stack
+numpy
+pandas
+scipy
+scikit-learn==1.5.1
+
+# Retrieval
+rank-bm25==0.2.2
+sentence-transformers==3.0.1
+torch                      # CUDA build recommended for dense encoding
+
+# Learning-to-rank / gradient boosting
+lightgbm==4.5.0
+xgboost==2.1.1
+
+# NLP / phonetics / text
+nltk==3.9
+jellyfish==1.1.0
+
+# Evaluation
+pytrec_eval==0.5
+
+# Plotting / notebooks / IO
+matplotlib
+seaborn
+tqdm
+pyarrow                    # parquet feature-matrix caching
+openpyxl                   # reading the results spreadsheet
+jupyterlab

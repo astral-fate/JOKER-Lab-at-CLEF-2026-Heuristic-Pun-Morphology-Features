@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite the following paper."
+title: "Cairo University at the CLEF 2026 JOKER Track: Heuristic Pun-Morphology Features and Tree Ensembles for Humor-Aware Information Retrieval"
+authors:
+  - family-names: "Emad Eldin"
+    given-names: "Fatimah"
+    affiliation: "Cairo University, Giza, Egypt"
+    email: "12422024441586@pg.cu.edu.eg"
+date-released: 2026-09-21
+license: MIT
+repository-code: "https://github.com/astral-fate/JOKER-Lab-at-CLEF-2026-Heuristic-Pun-Morphology-Features"
+keywords:
+  - information retrieval
+  - wordplay
+  - pun detection
+  - learning to rank
+  - feature engineering
+  - tree ensembles
+  - JOKER
+  - CLEF 2026
+preferred-citation:
+  type: conference-paper
+  title: "Cairo University at the CLEF 2026 JOKER Track: Heuristic Pun-Morphology Features and Tree Ensembles for Humor-Aware Information Retrieval"
+  authors:
+    - family-names: "Emad Eldin"
+      given-names: "Fatimah"
+  collection-title: "Working Notes of CLEF 2026 - Conference and Labs of the Evaluation Forum"
+  collection-type: "proceedings"
+  year: 2026
+  location:
+    name: "Jena, Germany"
